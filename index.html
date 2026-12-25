@@ -4,128 +4,100 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Tejas Goyal</title>
-  <meta name="description" content="Tejas Goyal — master's student at Carnegie Mellon working on post-training and alignment for large language models." />
-
+  <meta name="description" content="Tejas Goyal. ML at CMU. Qualcomm, OpenHands, Confluent." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <main>
+
     <header class="header">
       <div class="header-text">
         <h1>Tejas Goyal</h1>
-        <p class="tagline">Post-training &amp; alignment for large language models · Carnegie Mellon</p>
-        <nav class="links">
-          <a href="Tejas_Goyal_CV.pdf">CV</a>
-          <span class="dot">·</span>
+        <p class="role">ML at CMU · Qualcomm, OpenHands, Confluent</p>
+        <nav class="links" aria-label="Profiles">
+          <a href="Tejas_Goyal_CV.pdf">Resume</a>
           <a href="https://github.com/tejas-goyal">GitHub</a>
-          <span class="dot">·</span>
+          <a href="https://scholar.google.com/citations?user=4ZvBpj8AAAAJ&hl=en">Google Scholar</a>
           <a href="https://linkedin.com/in/tejas-goyal1">LinkedIn</a>
-          <span class="dot">·</span>
-          <a href="https://scholar.google.com/citations?user=4ZvBpj8AAAAJ&hl=en">Scholar</a>
-          <span class="dot">·</span>
-          <a href="mailto:tejasgoyal@cmu.edu">Email</a>
+          <a href="mailto:tejasgoyal@cmu.edu">tejasgoyal@cmu.edu</a>
         </nav>
       </div>
-      <img class="avatar" src="IMG_7203.jpg" alt="Tejas Goyal" />
+      <img class="avatar" src="avatar.jpg" alt="Tejas Goyal" />
     </header>
 
     <section class="about">
+      <p class="hello">Hi, I'm Tejas. I'm finishing a master's at Carnegie Mellon, where I split my time between open-source work on coding agents and research on how models are trained.</p>
       <p>
-        I'm a master's student at Carnegie Mellon working on post-training and
-        alignment for large language models. Lately I've been working on RL
-        for tool-using agents, rubric-based rewards for domains that are hard
-        to verify, and aligning models from a handful of preference judgments.
+        I contribute to <a href="https://github.com/OpenHands/OpenHands"><b>OpenHands</b></a>, the open-source coding agent. Most weeks I build a prototype with the Head of Product, most recently a marketplace for agent skills, and I wrote the <a href="https://github.com/OpenHands/OpenHands/pull/11029">timeout system for MCP tools</a> that more than 100,000 developers run. Last summer I interned with the modem team at <b>Qualcomm</b> in San Diego, building search and agents for their engineers.
       </p>
       <p>
-        I like working close to the model itself: the data, the objectives,
-        and the systems that serve it. I'm looking for research roles where I
-        can spend my time on the training stack behind frontier models.
+        My research is with Prof. Jaromir Savelka at CMU's <b>TEEL Lab</b>. <a href="https://arxiv.org/abs/2606.24004">Spec learning</a> aligns a model from twenty preference pairs with no training, and <a href="#papers">Learning to Escalate</a> asks whether agents follow rules they were never trained on. Right now I'm working on rewards for tasks that are hard to grade.
+      </p>
+      <p>
+        On the side I co-founded <a href="https://blueprintrai.com"><b>Blueprintr</b></a>, which turns a codebase into system designs a team can review. Before CMU I spent a year and a half at Confluent in Bangalore. I live in Pittsburgh, hike when I can, and listen to a lot of house music.
       </p>
     </section>
 
     <section>
-      <h2>Experience</h2>
-      <ul class="roles">
-        <li><span class="org">Qualcomm</span> — Machine Learning Engineer Intern <span class="yr">2026</span></li>
-        <li><span class="org">OpenHands</span> — Machine Learning Engineer <span class="yr">2025</span></li>
-        <li><span class="org">Confluent</span> — Technical Program Manager <span class="yr">2024–25</span></li>
-        <li><span class="org">Philips</span> — AI Engineer Intern <span class="yr">2023</span></li>
+      <h2>Recent</h2>
+      <ul class="dated">
+        <li><span class="when">Dec 2026</span><span>While reproducing Meta's Context Language Models paper I <a href="https://github.com/facebookresearch/context-language-models/issues/16">wrote up where the numbers did not match</a>. The authors fixed a config, corrected a figure, and released the reproduction code.</span></li>
+        <li><span class="when">Oct 2026</span><span>Spoke on Qualcomm's internship panel at Carnegie Mellon.</span></li>
+        <li><span class="when">Aug 2026</span><span>Finished a summer internship at Qualcomm in San Diego.</span></li>
+        <li><span class="when">Jul 2026</span><span><a href="https://aclanthology.org/2026.acl-srw.39/">Semantic Span Annotation</a> appeared at the ACL 2026 Student Research Workshop.</span></li>
+        <li><span class="when">Jun 2026</span><span>Posted <a href="https://arxiv.org/abs/2606.24004">Towards Spec Learning</a> to arXiv. It has since been accepted to NeurIPS 2026.</span></li>
+        <li><span class="when">2025</span><span>My <a href="https://github.com/OpenHands/OpenHands/pull/11029">MCP timeout change</a> was merged into OpenHands.</span></li>
       </ul>
-      <p class="section-note">Full history in my <a href="Tejas_Goyal_CV.pdf">CV</a>.</p>
     </section>
 
-    <section>
-      <h2>Research</h2>
-      <p class="section-note">With Prof. Jaromir Savelka at CMU's TEEL Lab.</p>
-
-      <article class="paper">
-        <h3>Learning to Escalate: Do LLM Agents Generalize Governance Policy to Unseen Rules?</h3>
-        <p class="meta">under review, ICLR 2027</p>
-        <p>
-          We train Qwen2.5-7B tool agents with SFT and then GRPO, holding whole
-          rule families out of training. Restraint transfers to rules the model
-          never saw, but escalation collapses from 99% to 8%, a failure that
-          violation-rate metrics miss.
-        </p>
-      </article>
-
-      <article class="paper">
-        <h3>Towards Spec Learning: Inference-Time Alignment from Preference Pairs</h3>
-        <p class="meta">
-          under review, NeurIPS 2026
-          · <a href="https://arxiv.org/abs/2606.24004">arXiv</a>
-        </p>
-        <p>
-          We compile a short instruction and a handful of preference judgments
-          into a natural-language "spec" that steers a model at inference time,
-          with no weight updates. On specialized domains it often beats direct
-          preference optimization trained on far more data, and the spec stays
-          human-readable.
-        </p>
-      </article>
-
-      <article class="paper">
-        <h3>Semantic Span Annotation: An Exploratory Study of LLM Annotation</h3>
-        <p class="meta">
-          ACL 2026, Student Research Workshop
-          · <a href="https://aclanthology.org/2026.acl-srw.39/">paper</a>
-        </p>
-        <p>
-          A study of when handing a model a structured definition of a label
-          helps it annotate expert text, and when it quietly hurts.
-        </p>
-      </article>
-
-      <p class="section-note">
-        Now working on rubric-based reward design for GRPO in hard-to-verify
-        domains, including generating rubrics from preference pairs.
-      </p>
+    <section id="papers">
+      <h2>Papers and code</h2>
+      <ol class="numbered">
+        <li><span>
+          <span class="title">Towards Spec Learning: Inference-Time Alignment from Preference Pairs</span>
+          <span class="meta"><i>NeurIPS 2026</i> · <a href="https://arxiv.org/abs/2606.24004">arXiv</a></span>
+          <span class="gist">A short instruction and a handful of preference judgments become a written spec that steers a model at inference time. It often beats preference optimization trained on far more data.</span>
+        </span></li>
+        <li><span>
+          <span class="title">Learning to Escalate: Do LLM Agents Generalize Governance Policy to Unseen Rules?</span>
+          <span class="meta"><i>ICLR 2027</i>, under review</span>
+          <span class="gist">Agents trained to hold back do so on rules they never saw. Agents trained to escalate do not: escalation falls from 99% to 8%, and the usual violation metrics miss it.</span>
+        </span></li>
+        <li><span>
+          <span class="title">Semantic Span Annotation: An Exploratory Study of LLM Annotation</span>
+          <span class="meta"><i>ACL 2026, Student Research Workshop</i> · <a href="https://aclanthology.org/2026.acl-srw.39/">paper</a></span>
+          <span class="gist">When does giving a model a structured definition of a label help it annotate expert text, and when does it quietly hurt?</span>
+        </span></li>
+        <li><span>
+          <span class="title">Configurable timeouts for MCP tool calls</span>
+          <span class="meta"><i>OpenHands</i> · <a href="https://github.com/OpenHands/OpenHands/pull/11029">PR #11029</a>, merged</span>
+        </span></li>
+        <li><span>
+          <span class="title">A frequency-aware eviction policy for SGLang's radix cache</span>
+          <span class="meta"><i>SGLang</i> · <a href="https://github.com/sgl-project/sglang/pull/23781">PR #23781</a>, proposed and not merged</span>
+        </span></li>
+      </ol>
     </section>
 
-    <section>
-      <h2>Selected open source</h2>
-      <ul class="oss">
-        <li>
-          <strong>SGLang</strong> — a frequency-aware radix cache eviction
-          policy for shared-prefix workloads, cutting mean time-to-first-token
-          by 22.8% and end-to-end latency by 12.8% on an H100. Runs in
-          production at Cursor, NVIDIA, and xAI.
-          <a href="https://github.com/sgl-project/sglang/pull/23781">#23781</a>
-        </li>
-        <li>
-          <strong>OpenHands</strong> — configurable timeouts for MCP tool calls
-          in an open-source coding-agent SDK used by 100K+ developers.
-          <a href="https://github.com/OpenHands/OpenHands/pull/11029">#11029</a>
-        </li>
+    <section class="timeline">
+      <h2>Experience and education</h2>
+      <ul class="dated">
+        <li><span class="when">2025 to now</span><span class="what"><b>OpenHands</b> (acquired by micro1), Open Source Contributor</span></li>
+        <li><span class="when">2025 to 2026</span><span class="what"><b>Carnegie Mellon University</b>, MS in Information Systems (Machine Learning)</span></li>
+        <li><span class="when">2026</span><span class="what"><b>Qualcomm</b>, Machine Learning Engineer Intern</span></li>
+        <li><span class="when">2024 to 2025</span><span class="what"><b>Confluent</b>, Technical Program Manager</span></li>
+        <li><span class="when">2023</span><span class="what"><b>Philips</b>, AI Engineer Intern</span></li>
+        <li><span class="when">Before that</span><span class="what"><b>PES University</b>, Bangalore</span></li>
       </ul>
     </section>
 
     <footer>
-      <p>Pittsburgh, PA · <a href="mailto:tejasgoyal@cmu.edu">tejasgoyal@cmu.edu</a></p>
+      <p>Last updated December 2026</p>
     </footer>
+
   </main>
 </body>
 </html>

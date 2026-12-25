@@ -4,6 +4,7 @@ Personal landing page. Static HTML/CSS, no build step.
 
 - `index.html` — page content
 - `style.css` — styling (Newsreader + Inter, slate accent, cream background)
+- `avatar.jpg` — header photo (compressed; `IMG_7203.jpg` is the original and is no longer used)
 - `Tejas_Goyal_CV.pdf` — linked from the CV button
 
 ## Local preview
